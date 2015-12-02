@@ -146,3 +146,10 @@ Here are some more connecting words:
 | :arrow_right_hook: | `while` |
 | :arrows_counterclockwise:   | `for` |
 | :left_right_arrow: | `between` |
+
+To close out the clauses of a conjunction, use :grey_exclamation: if you need to.
+
+| Emoji | English |
+|-------|---------|
+| :left_right_arrow: :point_left: :heavy_plus_sign: :point_up: :grey_exclamation: :arrow_forward: :car: | `Between you and me, there is a car.` |
+| :back: :point_left: :money_with_wings: :pizza: :twisted_rightwards_arrows: :point_up: | `I bought pizza with you.` |
