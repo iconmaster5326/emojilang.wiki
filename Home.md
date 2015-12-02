@@ -151,5 +151,16 @@ To close out the clauses of a conjunction, use :grey_exclamation: if you need to
 
 | Emoji | English |
 |-------|---------|
-| :left_right_arrow: :point_left: :heavy_plus_sign: :point_up: :grey_exclamation: :arrow_forward: :car: | `Between you and me, there is a car.` |
 | :back: :point_left: :money_with_wings: :pizza: :twisted_rightwards_arrows: :point_up: | `I bought pizza with you.` |
+| :left_right_arrow: :point_left: :heavy_plus_sign: :point_up: :grey_exclamation: :arrow_forward: :car: | `Between you and me, there is a car.` |
+
+## Comparatives.
+
+Comparatives are useful adjectives. Let me show you:
+
+| Emoji | English |
+|-------|---------|
+| :point_right: :arrow_forward: :arrow_up_small: :smile: :arrow_down_small: :point_up: | `I am more happy than you.` |
+| :point_right: :arrow_forward: :arrow_down_small: :smile: :arrow_up_small: :point_up: | `I am less happy than you.` |
+
+So you just the up and down arrows where they need to be, and it works out.
