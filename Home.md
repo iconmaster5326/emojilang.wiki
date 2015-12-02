@@ -62,6 +62,7 @@ There we are! Verbs work as you'd expect from your familiar English. Verbs, bein
 | :heart_eyes: | `to love` |
 | :yum: | `to eat` |
 | :money_with_wings: | `to buy` or `to spend` |
+| :open_hands: | `to want` |
 
 As you can see, verbs are like actions based on the meaning of the noun version of the emoji. Simple.
 
