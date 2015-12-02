@@ -42,6 +42,7 @@ Here's some other basic nouns that you'll need to understand.
 | :ok: or :ok_hand: | `okay` |
 | :wave: | `hello` or `goodbye` |
 | :symbols: | `Emoji` |
+| :bust_in_silhouette: | `he` or `she` or `it` |
 
 ## Verbs.
 
