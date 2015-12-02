@@ -132,3 +132,17 @@ Used at the beginning of a sentence, they do this:
 |-------|---------|
 | :back: :point_left: :eyes: :black_circle: :car: | `I saw a black car.` |
 | :soon: :point_left: :yum: :pear: | `I will eat a pear.` |
+
+## Conjunctions.
+
+Here are some more connecting words:
+
+| Emoji | English |
+|-------|---------|
+| :arrow_lower_right:  | `at` |
+| :twisted_rightwards_arrows:  | `with` |
+| :arrow_heading_down:   | `if` |
+| :arrow_heading_up:   | `then` |
+| :arrow_right_hook: | `while` |
+| :arrows_counterclockwise:   | `for` |
+| :left_right_arrow: | `between` |
