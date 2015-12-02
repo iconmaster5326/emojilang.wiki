@@ -59,8 +59,8 @@ There we are! Verbs work as you'd expect from your familiar English. Verbs, bein
 | :eyes: | `to see` |
 | :ear: | `to hear` or `to listen` |
 | :feet: | `to go` |
-| :heart: | `to like` |
-| :heart_eyes: | `to love` |
+| :star: | `to like` |
+| :heart: | `to love` |
 | :yum: | `to eat` |
 | :money_with_wings: | `to buy` or `to spend` |
 | :open_hands: | `to want` |
@@ -74,8 +74,8 @@ Here are some sentences you might wish to look at:
 |-------|---------|
 | :point_left: :arrow_forward: :ok: | `I am okay.` |
 | :point_up: :eyes: :car: | `You see a car.` |
-| :busts_in_silhouette: :heart: :pizza: | `We like pizza.` |
-| :point_left: :heart_eyes: :point_up: | `I love you.` |
+| :busts_in_silhouette: :star: :pizza: | `We like pizza.` |
+| :point_left: :heart: :point_up: | `I love you.` |
 
 ## Sentences.
 
@@ -127,7 +127,7 @@ With these, you can make more complex sentences:
 | Emoji | English |
 |-------|---------|
 | :point_left: :arrow_forward: :no_entry_sign: :smile: | `I am not happy.` |
-| :point_left: :heart: :pizza: :heavy_plus_sign: :hamburger: | `I like pizza and burgers.` |
+| :point_left: :star: :pizza: :heavy_plus_sign: :hamburger: | `I like pizza and burgers.` |
 | :point_up: :no_entry_sign: :eyes: :point_left: | `You do not see me.` |
 
 ## Tense.
@@ -161,6 +161,7 @@ Here are some more connecting words:
 | :arrows_counterclockwise:   | `for` |
 | :left_right_arrow: | `between` |
 | :on: | `on` |
+| :arrow_upper_right: | `but` |
 
 To close out the clauses of a conjunction, use :grey_exclamation: if you need to.
 
