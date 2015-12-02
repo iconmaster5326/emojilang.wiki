@@ -41,6 +41,7 @@ Here's some other basic nouns that you'll need to understand.
 | :-1: | `no` |
 | :ok: or :ok_hand: | `okay` |
 | :wave: | `hello` or `goodbye` |
+| :symbols: | `Emoji` |
 
 ## Verbs.
 
