@@ -146,6 +146,7 @@ Here are some more connecting words:
 | :arrow_right_hook: | `while` |
 | :arrows_counterclockwise:   | `for` |
 | :left_right_arrow: | `between` |
+| :on: | `on` |
 
 To close out the clauses of a conjunction, use :grey_exclamation: if you need to.
 
@@ -164,3 +165,20 @@ Comparatives are useful adjectives. Let me show you:
 | :point_right: :arrow_forward: :arrow_down_small: :smile: :arrow_up_small: :point_up: | `I am less happy than you.` |
 
 So you just the up and down arrows where they need to be, and it works out.
+
+## Commands.
+
+How do you tell someone to do something? With an arrow, of course!
+
+| Emoji | English |
+|-------|---------|
+| :fast_forward: :money_with_wings: :pizza: | `Please buy pizza.` |
+| :information_source: :dragon: :exclamation: :fast_forward: :money_with_wings: :pizza: | `iconmaster, please buy pizza.` |
+
+Emoji is a nice language, mainly because 'please' is a built-in feature of every command.
+
+Of course, you also need this:
+
+| Emoji | English |
+|-------|---------|
+| :bow: | `Thank you` or `You're welcome` |
