@@ -37,8 +37,8 @@ Here's some other basic nouns that you'll need to understand.
 | :point_left: or :point_right:  | `me` or `I` |
 | :point_up: | `you` |
 | :busts_in_silhouette: | `you all` or `we` |
-| :+1: | `yes` |
-| :-1: | `no` |
+| :+1: | `yes` or `good` |
+| :-1: | `no` or `bad` |
 | :ok: or :ok_hand: | `okay` |
 | :wave: | `hello` or `goodbye` |
 | :symbols: | `Emoji` |
