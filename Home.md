@@ -115,3 +115,20 @@ With these, you can make more complex sentences:
 | :point_left: :arrow_forward: :no_entry_sign: :smile: | `I am not happy.` |
 | :point_left: :heart: :pizza: :heavy_plus_sign: :hamburger: | `I like pizza and burgers.` |
 | :point_up: :no_entry_sign: :eyes: :point_left: | `You do not see me.` |
+
+## Tense.
+
+Sometimes, we must refer to things that occur in the past or future.
+
+| Emoji | English |
+|-------|---------|
+| :back: | past tense modifier |
+| :soon: | future tense modifier |
+| :end: | present tense modifier |
+
+Used at the beginning of a sentence, they do this:
+
+| Emoji | English |
+|-------|---------|
+| :back: :eyes: :black_circle: :car: | `I saw a black car.` |
+| :soon: :point_left: :yum: :pear: | `I will eat a pear.` |
