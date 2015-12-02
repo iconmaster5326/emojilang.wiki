@@ -29,3 +29,46 @@ Some nouns (and indeed, words) are compound; that is, made up of more than one s
 | :us: :crown: | `Barack Obama` |
 
 Indeed, most names are compound! My name is :information_source: :dragon:. What's your name in Emoji?
+
+Here's some other basic nouns that you'll need to understand.
+
+| Emoji | English |
+|-------|---------|
+| :point_left: or :point_right:  | `me` or `I` |
+| :point_up: | `you` |
+| :busts_in_silhouette: | `you all` or `we` |
+| :+1: | `yes` |
+| :-1: | `no` |
+| :ok: or :ok_hand: | `okay` |
+
+## Verbs.
+
+Let's start simple. How do I say `I am iconmaster`? Well, we know the words for `iconmaster` and `I`. So let's just use a verb, and:
+
+| Emoji | English |
+|-------|---------|
+| :point_left: :arrow_forward: :information_source: :dragon: | `I am iconmaster` |
+
+There we are! Verbs work as you'd expect from your familiar English. Verbs, being more abstract, might be harder to create meaning for at first glance, but you'll quickly come to learn the following verbs:
+
+| Emoji | English |
+|-------|---------|
+| :arrow_forward: | `to be` |
+| :eyes: | `to see` |
+| :ear: | `to hear` or `to listen` |
+| :feet: | `to go` |
+| :heart: | `to like` |
+| :heart_eyes: | `to love` |
+| :yum: | `to eat` |
+| :money_with_wings: | `to buy` or `to spend` |
+
+As you can see, verbs are like actions based on the meaning of the noun version of the emoji. Simple.
+
+Here are some sentences you might wish to look at:
+
+| Emoji | English |
+|-------|---------|
+| :point_left: :arrow_forward: :ok: | `I am okay` |
+| :point_up: :eyes: :car: | `You see a car` |
+| :busts_in_silhouette: :heart: :pizza: | `We like pizza` |
+| :point_left: :heart_eyes: :point_up: | `I love you` |
