@@ -40,6 +40,7 @@ Here's some other basic nouns that you'll need to understand.
 | :+1: | `yes` |
 | :-1: | `no` |
 | :ok: or :ok_hand: | `okay` |
+| :wave: | `hello` or `goodbye` |
 
 ## Verbs.
 
@@ -47,7 +48,7 @@ Let's start simple. How do I say `I am iconmaster`? Well, we know the words for 
 
 | Emoji | English |
 |-------|---------|
-| :point_left: :arrow_forward: :information_source: :dragon: | `I am iconmaster` |
+| :point_left: :arrow_forward: :information_source: :dragon: | `I am iconmaster.` |
 
 There we are! Verbs work as you'd expect from your familiar English. Verbs, being more abstract, might be harder to create meaning for at first glance, but you'll quickly come to learn the following verbs:
 
@@ -68,7 +69,31 @@ Here are some sentences you might wish to look at:
 
 | Emoji | English |
 |-------|---------|
-| :point_left: :arrow_forward: :ok: | `I am okay` |
-| :point_up: :eyes: :car: | `You see a car` |
-| :busts_in_silhouette: :heart: :pizza: | `We like pizza` |
-| :point_left: :heart_eyes: :point_up: | `I love you` |
+| :point_left: :arrow_forward: :ok: | `I am okay.` |
+| :point_up: :eyes: :car: | `You see a car.` |
+| :busts_in_silhouette: :heart: :pizza: | `We like pizza.` |
+| :point_left: :heart_eyes: :point_up: | `I love you.` |
+
+## Sentences.
+
+Because of how often we leave out spacing in Emoji, multiple sentences could run together, and nobody wants that. To prevent this, we use exclamation marks:
+
+| Emoji | English |
+|-------|---------|
+| :wave: :exclamation: :point_left: :arrow_forward: :information_source: :dragon: :exclamation: | `Hello. I am iconmaster.` |
+
+This allows us to write more than 1 sentence per line, which is always good.
+
+Note the periods in the English translation above. This begs the question: How do we express exclamation? Simple.
+
+| Emoji | English |
+|-------|---------|
+| :wave: :bangbang: :point_left: :arrow_forward: :information_source: :dragon: :bangbang: | `Hello! I am iconmaster!` |
+
+That sounds much more amicable, does it not?
+
+Questions are also possible, with the question mark, of course:
+
+| Emoji | English |
+|-------|---------|
+| :wave: :bangbang: :point_up: :arrow_forward: :information_source: :dragon: :question: | `Hello! Are you iconmaster?` |
