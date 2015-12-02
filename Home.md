@@ -99,6 +99,17 @@ Questions are also possible, with the question mark, of course:
 |-------|---------|
 | :wave: :bangbang: :point_up: :arrow_forward: :information_source: :dragon: :question: | `Hello! Are you iconmaster?` |
 
+## Adjectives.
+
+To modify nouns (and even verbs!), more symbols can be used:
+
+| Emoji | English |
+|-------|---------|
+| :microscope: :apple: | `small apple` |
+| :white_circle: :book: | `white book` |
+| :four: :two: :cat2: | `42 cats` |
+| :smile: :runner: | `to run happily` |
+
 ## Logic.
 
 Logic is important. Here are some logic connector words:
