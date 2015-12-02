@@ -97,3 +97,21 @@ Questions are also possible, with the question mark, of course:
 | Emoji | English |
 |-------|---------|
 | :wave: :bangbang: :point_up: :arrow_forward: :information_source: :dragon: :question: | `Hello! Are you iconmaster?` |
+
+## Logic.
+
+Logic is important. Here are some logic connector words:
+
+| Emoji | English |
+|-------|---------|
+| :no_entry_sign: | `not` |
+| :heavy_plus_sign: | `and` |
+| :heavy_multiplication_x: | `or` |
+
+With these, you can make more complex sentences:
+
+| Emoji | English |
+|-------|---------|
+| :point_left: :arrow_forward: :no_entry_sign: :smile: | `I am not happy.` |
+| :point_left: :heart: :pizza: :heavy_plus_sign: :hamburger: | `I like pizza and burgers.` |
+| :point_up: :no_entry_sign: :eyes: :point_left: | `You do not see me.` |
