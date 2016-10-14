@@ -147,6 +147,7 @@ Used at the beginning of a sentence, they do this:
 |-------|---------|
 | :back: :point_left: :eyes: :black_circle: :car: | `I saw a black car.` |
 | :soon: :point_left: :yum: :pear: | `I will eat a pear.` |
+| :end: :point_left: :arrow_forward: :running_man: | `I am running.` |
 
 ## Conjunctions.
 
