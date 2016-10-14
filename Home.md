@@ -216,3 +216,31 @@ To say something more strongly than usual, All you need to do is repeat yourself
 | :+1: | `good` |
 | :+1: :+1: | `very good` |
 | :+1: :+1: :+1: | `VERY good` |
+
+## Pluralization.
+
+Saying that there is a lot of something is like saying something has emphasis on the numbers. Therefore, why not double up those emoji for pluralization?
+
+| Emoji | English |
+|-------|---------|
+| :apple: | `apple` |
+| :apple: :apple: | `apples` |
+| :apple: :apple: :apple: | `many apples` |
+| :apple: :apple: :apple: :apple: | `a whole lot of apples` |
+
+## Possesives.
+
+Owning things are important. Important enough to warrant a special conjunctive:
+
+| Emoji | English |
+|-------|---------|
+| :arrow_backward: | `of` |
+
+This is used like `'s` is used. Even where one would think to use `of` first!
+
+| Emoji | English |
+|-------|---------|
+| :cat: :arrow_backward: :eye: | `cat's eye` |
+| :information_source: :dragon: :arrow_backward: :dragon_face: | `iconmaster's head` |
+| :hourglass: :hourglass: :arrow_backward: :+1: :+1: | `the best of times` |
+
