@@ -209,6 +209,8 @@ If you really need to make sure your meaning with multiple compound words stays 
 |-------|---------|
 | :no_entry_sign: :small_red_triangle: :point_left: :heavy_plus_sign: :point_up: :small_red_triangle_down: | `not me and you` |
 
+You can omit the final :small_red_triangle_down: if the ending of the compound word is obvious enough.
+
 ## Emphasis.
 
 To say something more strongly than usual, All you need to do is repeat yourself:
