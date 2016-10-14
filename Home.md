@@ -163,6 +163,8 @@ Here are some more connecting words:
 | :left_right_arrow: | `between` |
 | :on: | `on` |
 | :arrow_upper_right: | `but` |
+| :on: :back: | `before` |
+| :on: :soon: | `after` |
 
 To close out the clauses of a conjunction, use :grey_exclamation: if you need to.
 
