@@ -249,3 +249,6 @@ This is used like `'s` is used. Even where one would think to use `of` first!
 | :information_source: :dragon: :arrow_backward: :dragon_face: | `iconmaster's head` |
 | :hourglass: :hourglass: :arrow_backward: :+1: :+1: | `the best of times` |
 
+## Further Resources
+
+You can check out the [Dictionary](Dictionary) for a list of compound emojis you'll need. Trust me, you'll need a lot of them.
