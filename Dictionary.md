@@ -13,3 +13,7 @@ For now, we use the order of the listings on [this site](http://emojipedia.org/)
 | :speech_balloon: :abcd: | `language` |
 | :globe_with_meridians: :spider_web: | `Internet` |
 | :hammer_and_wrench: | `to create` |
+| :laughing: | `silly`, `funny`, `to laugh` |
+| 👉 | `that` |
+| 🔵🐓🌐🕸 | `Twitter` |
+| ❄️ | `snowflake`, `cold`, `cool` |
