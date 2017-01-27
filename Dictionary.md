@@ -17,3 +17,4 @@ For now, we use the order of the listings on [this site](http://emojipedia.org/)
 | 👉 | `that` |
 | 🔵🐓🌐🕸 | `Twitter` |
 | ❄️ | `snowflake`, `cold`, `cool` |
+| 💯 | `100`, `perfect`, `perfection` |
