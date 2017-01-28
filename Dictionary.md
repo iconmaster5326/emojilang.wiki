@@ -8,13 +8,13 @@ For now, we use the order of the listings on [this site](http://emojipedia.org/)
 
 | Emoji | English |
 |-------|---------|
-| :thinking: :minidisc:  | `memory`, `to remember` |
-| :one: :arrow_backward: :busts_in_silhouette: | `anyone` |
-| :speech_balloon: :abcd: | `language` |
-| :globe_with_meridians: :spider_web: | `Internet` |
-| :hammer_and_wrench: | `to create` |
-| :laughing: | `silly`, `funny`, `to laugh` |
+| 😆 | `silly`, `funny`, `to laugh` |
+| 🤔💽 | `memory`, `to remember` |
 | 👉 | `that` |
-| 🔵🐓🌐🕸 | `Twitter` |
+| 🌐🕸 | `Internet` |
 | ❄️ | `snowflake`, `cold`, `cool` |
+| 🛠 | `to create` |
+| 💬🔡 | `language` |
+| 1️⃣️◀️👤 | `anyone` |
 | 💯 | `100`, `perfect`, `perfection` |
+| 🔵🐓🌐🕸 | `Twitter` |
