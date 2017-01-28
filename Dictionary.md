@@ -184,6 +184,10 @@ For now, we use the order of the listings on [this site](http://emojipedia.org/)
 | 🚰 | `to drink` |
 | 🚫 | `not` |
 | 🔞 | `adult`, `NSFW` |
+| ❗️ | period |
+| ‼️ | exclamation mark |
+| ❓ | question mark |
+| ❕ | comma-like separator |
 | ➕ | `and` |
 | ✖️ | `or` |
 | ▶️ | `to be` |
