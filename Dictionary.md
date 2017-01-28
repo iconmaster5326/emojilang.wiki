@@ -152,6 +152,7 @@ For now, we use the order of the listings on [this site](http://emojipedia.org/)
 | 💡 | `bulb`, `idea` |
 | 🔖 | `mark`, `to mark` |
 | 💸 | `to buy`, `to spend` |
+| ⌛️ | `time` |
 | 📤 | `to send` |
 | 📥 | `to get`, `to receive` |
 | 📦 | `box`, `cube` |
@@ -183,6 +184,29 @@ For now, we use the order of the listings on [this site](http://emojipedia.org/)
 | 🚰 | `to drink` |
 | 🚫 | `not` |
 | 🔞 | `adult`, `NSFW` |
+| ➕ | `and` |
+| ✖️ | `or` |
+| ▶️ | `to be` |
+| ↘️ | `at` |
+| 🔀 | `with` |
+| ⤵️ | `if` |
+| ⤴️ | `then` |
+| ↪️ | `while` |
+| 🔄 | `for` |
+| ↔️ | `between` |
+| ↗️ | `but` |
+| 🔛 | `on` |
+| 🔛🔙 | `before` |
+| 🔛🔜 | `after` |
+| ◀️ | `of` (as in possession) |
+| 🔼 | `more` (used in comparative modifier) |
+| 🔽 | `less` (used in comparative modifier) |
+| ⏩ | `please` (as in command) |
+| 🔺 | Opens parenthesis or quote |
+| 🔻 | Closes parenthesis or quote |
+| 🔙 | past tense modifier |
+| 🔜 | future tense modifier |
+| 🔚 | present tense modifier |
 | ☮️ | `peace` |
 | ♻️ | `to recycle` |
 | ♋ | `cancer` (both disease and Zodiac sign) |
