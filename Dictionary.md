@@ -2,7 +2,7 @@ Here is a list of emojis and what they might mean.
 
 ## Collation Order in Emoji
 
-For now, we use the order of the listings on [this site](http://emojipedia.org/) to provide the correct order for this dictionary, sorted first by top-bar category and then by category listing. However, we may want to develop a standard collation order in the future.
+For now, we use the order of the listings on [this site](http://emojipedia.org/) to provide the correct order for this dictionary, sorted first by top-bar category and then by category listing. However, we may want to develop a standard collation order in the future, as the above reference counts the same emoji in more than one place.
 
 ## The List
 
@@ -96,15 +96,111 @@ For now, we use the order of the listings on [this site](http://emojipedia.org/)
 | 🎩 | `hat` |
 | 💍 | `ring` |
 | | |
-| 🐓 | `bird`, `chicken` |
+| 🙈 | `blind` |
+| 🙉 | `deaf` |
+| 🙊 | `dumb` |
+| 💥 | `explosion`, `to explode` |
+| 🐾 | `paw`, `to go` |
+| 🐦 | `bird` |
+| 🦎 | `lizard`, `reptile` |
+| 🥀 | `wilted`, `to wilt` |
+| 🌼 | `flower` |
+| 🌳 | `tree` |
+| 🍀 | `luck`, `lucky` |
+| 🌰 | `nut` |
+| 🌎 | `world`, `Earth` |
 | 🌐🕸 | `the Internet` |
+| 🌙 | `moon` |
+| ☀️ | `sun` |
+| ⭐️ | `like`, `to like` |
+| 🌟 | `star` |
+| ⛈️ | `storm`, `to storm` |
+| 🌧️ | `rain`, `to rain` |
+| 🌨️ | `snow`, `to snow` |
+| 🌬️ | `blow`, `to blow` |
+| ⚡ | `lightning` |
+| 💧 | `water`, `drop` |
 | ❄️ | `snowflake`, `cold`, `cool` |
-| 🍖🐓 | `chicken` (unambiguous compared to just "🐓") |
+| ✨ | `sparkle`, `shine`, `glow` |
 | | |
-| 🛠 | `to create` |
+| 🍳 | `to cook` |
+| 🍽️ | `meal`, `to serve` (food) |
 | | |
+| 🎨 | `art`, `to paint` |
+| 🎭 | `to perform` |
+| 🎗️ | `reminder`, `to remind` |
+| 🎮 | `video game`, `to play` (a game) |
+| 🎲 | `dice`, `chance` |
+| 🎬 | `to direct` |
+| | |
+| 🏗️ | `to build` |
+| 🏘️ | `town` |
+| 🏙️ | `city` |
+| 🏠 | `house`, `home` |
+| 🌌 | `galaxy` |
+| 💵 | `money`, `cash` |
+| | |
+| ☠️ | `bone`, `to kill` |
+| 🚿 | `shower`, `to shower` |
+| 🛠 | `tool`, `to create` |
+| 🌡️ | `thermometer`, `temperature` |
+| 🎉 | `party`, `to party`, `to celebrate` |
+| 🔌 | `plug`, `to charge` |
+| 💾 | `floppy disk`, `to save` |
+| 🔍 | `to search`, `to look for` |
+| 🔬 | `microscope`, `small` |
+| 💡 | `bulb`, `idea` |
+| 🔖 | `mark`, `to mark` |
+| 💸 | `to buy`, `to spend` |
+| 📤 | `to send` |
+| 📥 | `to get`, `to receive` |
+| 📦 | `box`, `cube` |
+| 🔫 | `gun`, `to shoot` |
+| 🛡️ | `shield`, `defense`, `to defend` |
+| 🔧 | `wrench`, `to repair` |
+| ⚖️ | `to balance`, `to judge` |
+| 🚬 | `cigar`, `cigarette`, `to smoke` |
+| ⚰️ | `coffin`, `to bury` |
+| 🏳️ | `flag`, `to surrender` |
+| 🔮 | `to predict`, `to foresee` |
+| 🏁 | `to finish`, `to complete` |
+| | |
+| ❤️ | `love`, `to love` |
+| 💔 | `hate`, `to hate` |
+| 💚 | `green` |
+| 💛 | `yellow` |
+| 💜 | `purple` |
+| 💤 | `sleep`, `to sleep` |
+| 💢 | `angry`, `to anger` |
+| 💬 | `to speak`, `to say` |
 | 💬🔡 | `language` |
+| 💭 | `imagination`, `to imagine` |
+| 🛑 | `to stop` |
+| 🎴 | `card` |
+| 🔇 | `mute`, `to mute` |
+| 🔊 | `sound` |
+| 🎶 | `music` |
+| 🚰 | `to drink` |
+| 🚫 | `not` |
+| 🔞 | `adult`, `NSFW` |
+| ☮️ | `peace` |
+| ♻️ | `to recycle` |
+| ♋ | `cancer` (both disease and Zodiac sign) |
+| 🔅 | `dim` |
+| 🔆 | `bright`, `light` |
+| #️⃣  | `digit` |
 | 1️⃣️◀️👤 | `anyone` |
 | 💯 | `100`, `perfect`, `perfection` |
+| 🔡 | `letter` |
+| 🔢 | `number` |
+| 🔣 | `symbol`, `emoji` |
+| 🆑 | `clear`, `to clear` |
+| ℹ️ | `information`, `icon` |
+| 🆘 | `help`, `to help` |
+| 🆚 | `to oppose` |
+| ⚪ | `white` |
+| ⚫ | `black` |
+| 🔴 | `red` |
+| 🔶 | `orange` |
 | 🔵 | `blue` |
-| 🔵🐓🌐🕸 | `Twitter` |
+| 🔵🐦🌐🕸 | `Twitter` |
