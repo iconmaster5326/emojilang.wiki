@@ -11,10 +11,13 @@ For now, we use the order of the listings on [this site](http://emojipedia.org/)
 | 😆 | `silly`, `funny`, `to laugh` |
 | 🤔💽 | `memory`, `to remember` |
 | 👉 | `that` |
-| 🌐🕸 | `Internet` |
+| 🐓 | `bird`, `chicken` |
+| 🌐🕸 | `the Internet` |
 | ❄️ | `snowflake`, `cold`, `cool` |
+| 🍖🐓 | `chicken` (unambiguous compared to just "🐓") |
 | 🛠 | `to create` |
 | 💬🔡 | `language` |
 | 1️⃣️◀️👤 | `anyone` |
 | 💯 | `100`, `perfect`, `perfection` |
+| 🔵 | `blue` |
 | 🔵🐓🌐🕸 | `Twitter` |
