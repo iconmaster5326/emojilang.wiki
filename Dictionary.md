@@ -34,7 +34,8 @@ For now, we use the order of the listings on [this site](http://emojipedia.org/)
 | 🤤 | `drool`, `to drool` |
 | 😓 | `sweat`, `to sweat` |
 | 🤑 | `greed`, `greedy` |
-| 😭 | `cry`, `to cry` |
+| 😢 | `cry`, `to cry` |
+| 😢💧 | `tear` |
 | 😱 | `scream`, `to scream` |
 | 😡 | `anger`, `to anger` |
 | 😇 | `angel`, `pure` |
@@ -95,6 +96,10 @@ For now, we use the order of the listings on [this site](http://emojipedia.org/)
 | 👢 | `boot` |
 | 🎩 | `hat` |
 | 💍 | `ring` |
+| 💺 | `seat`, `to sit` |
+| 📏 | `ruler`, `long` |
+| 📏🕳 | `deep` |
+| 📏🌊 | `river` |
 | | |
 | 🙈 | `blind` |
 | 🙉 | `deaf` |
@@ -182,6 +187,7 @@ For now, we use the order of the listings on [this site](http://emojipedia.org/)
 | 🔊 | `sound` |
 | 🎶 | `music` |
 | 🚰 | `to drink` |
+| 🚼 | `to change` |
 | 🚫 | `not` |
 | 🔞 | `adult`, `NSFW` |
 | ❗️ | period |
