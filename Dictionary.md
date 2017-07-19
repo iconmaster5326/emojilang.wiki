@@ -2,7 +2,7 @@ Here is a list of emojis and what they might mean.
 
 ## Collation Order in Emoji
 
-For now, we use the order of the listings on [this site](http://emojipedia.org/) to provide the correct order for this dictionary, sorted first by top-bar category and then by category listing. However, we may want to develop a standard collation order in the future, as the above reference counts the same emoji in more than one place.
+This should be organized by Unicode value. It currently is not. Of course, the question is if it should be collated by UTF-8 or UTF-32, if there's a difference in collation between the two...
 
 ## The List
 
